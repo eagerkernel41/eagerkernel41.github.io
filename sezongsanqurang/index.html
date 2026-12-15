@@ -1,0 +1,1138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>色棕三区_色棕三区工艺与分色方案_色棕三区配色与品质标准</title>
+<meta name="description" content="色棕三区专注棕色调分色管理与配色落地方案，提供色棕三区的原料筛选、工艺参数、批次色差控制与行业应用指南，帮助品牌稳定呈现统一棕色调。">
+<meta name="keywords" content="色棕三区,色棕三区分色,色棕三区配色方案,色棕三区色差控制,色棕三区工艺,棕色系分色管理">
+<meta name="author" content="色棕三区">
+<meta property="og:title" content="色棕三区_色棕三区工艺与分色方案_色棕三区配色与品质标准">
+<meta property="og:description" content="色棕三区专注棕色调分色管理与配色落地方案，提供色棕三区的原料筛选、工艺参数、批次色差控制与行业应用指南。">
+<link rel="canonical" href="https://www.sezongsanqu.example/">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1600&q=70">
+<style>
+:root{
+  --c-brown:#7a4f30;
+  --c-brown-deep:#4a2d1a;
+  --c-brown-mid:#9d6b45;
+  --c-tan:#d8b795;
+  --c-sand:#f2e9df;
+  --c-ink:#2a2622;
+  --c-ink-soft:#5b544c;
+  --c-line:#e2d7cb;
+  --c-accent:#b0562c;
+  --c-cream:#fbf7f2;
+  --c-green:#5f7a5a;
+  --radius:14px;
+  --shadow-s:0 2px 8px rgba(74,45,26,.08);
+  --shadow-m:0 10px 30px rgba(74,45,26,.12);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--c-ink);
+  background:var(--c-cream);
+  line-height:1.75;
+  font-size:1rem;
+  overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--c-brown);text-decoration:none;}
+a:hover{color:var(--c-accent);}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--c-accent);outline-offset:3px;border-radius:6px;}
+::selection{background:var(--c-tan);color:var(--c-brown-deep);}
+
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--c-brown-deep);color:#fff;padding:.7rem 1.1rem;z-index:999;}
+.skip-link:focus{left:.5rem;top:.5rem;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(251,247,242,.92);
+  backdrop-filter:saturate(150%) blur(10px);
+  border-bottom:1px solid var(--c-line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.22rem;letter-spacing:.02em;color:var(--c-brown-deep);}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--c-brown) 0%,var(--c-brown-mid) 45%,var(--c-tan) 100%);
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.45);
+  display:grid;place-items:center;color:#fff;font-size:.72rem;font-weight:700;letter-spacing:-.03em;
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--c-line);border-radius:10px;
+  width:2.75rem;height:2.5rem;align-items:center;justify-content:center;flex-direction:column;gap:.28rem;
+}
+.nav-toggle span{display:block;width:1.15rem;height:2px;background:var(--c-brown-deep);border-radius:2px;transition:transform .25s,opacity .25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+.site-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+.site-nav a{
+  display:inline-block;padding:.5rem .82rem;border-radius:999px;font-size:.94rem;color:var(--c-ink-soft);
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a.active{background:var(--c-sand);color:var(--c-brown-deep);}
+@media (max-width:900px){
+  .nav-toggle{display:flex;}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--c-line);
+    box-shadow:var(--shadow-m);max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .site-nav[data-open="true"]{max-height:26rem;}
+  .site-nav ul{flex-direction:column;padding:.6rem 1.2rem 1.1rem;gap:.15rem;}
+  .site-nav a{display:block;padding:.72rem .5rem;border-radius:8px;}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#fdf8f3;overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(58,34,18,.92) 0%,rgba(96,60,33,.78) 48%,rgba(140,92,54,.55) 100%),
+    url("https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{padding:clamp(3.5rem,9vw,7rem) 0 clamp(3rem,7vw,5.5rem);display:grid;gap:2rem;grid-template-columns:1.15fr .85fr;align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:.18em;
+  text-transform:uppercase;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.35rem .85rem;border-radius:999px;margin:0 0 1.1rem;
+}
+.hero h1{font-size:clamp(1.95rem,4.6vw,3.15rem);line-height:1.24;margin:0 0 1rem;font-weight:800;letter-spacing:.01em;}
+.hero h1 em{font-style:normal;color:var(--c-tan);}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.14rem);max-width:38rem;color:#f0e3d6;margin:0 0 1.8rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.82rem 1.5rem;border-radius:999px;font-weight:700;font-size:.97rem;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--c-tan);color:#432a17;box-shadow:var(--shadow-s);}
+.btn-primary:hover{background:#efd9c2;transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.22);color:#432a17;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:18px;padding:1.3rem;backdrop-filter:blur(4px);
+}
+.hero-stats div strong{display:block;font-size:1.6rem;line-height:1.2;color:#fff;}
+.hero-stats div span{font-size:.85rem;color:#e6d5c4;}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 3rem;}
+}
+
+/* ---------- section base ---------- */
+.section{padding:clamp(2.8rem,6vw,4.6rem) 0;}
+.section-head{margin-bottom:2.2rem;max-width:52rem;}
+.section-head h2{font-size:clamp(1.45rem,3vw,2.05rem);margin:.2rem 0 .7rem;color:var(--c-brown-deep);line-height:1.32;}
+.section-head p{margin:0;color:var(--c-ink-soft);}
+.kicker{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--c-accent);font-weight:700;}
+.alt-bg{background:linear-gradient(180deg,#f7efe5 0%,#fbf7f2 100%);}
+.dark-bg{background:var(--c-brown-deep);color:#f4e9dd;}
+.dark-bg .section-head h2{color:#fdf6ee;}
+.dark-bg .section-head p{color:#d9c8b8;}
+.dark-bg .kicker{color:var(--c-tan);}
+
+/* ---------- cards grid ---------- */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+@media (max-width:960px){.grid-3{grid-template-columns:repeat(2,1fr);}.grid-4{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:640px){.grid-3,.grid-2,.grid-4{grid-template-columns:1fr;}}
+
+.card{
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-m);border-color:var(--c-tan);}
+.card-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--c-sand);}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-thumb img{transform:scale(1.06);}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.08rem;color:var(--c-brown-deep);line-height:1.45;}
+.card-body p{margin:0;font-size:.93rem;color:var(--c-ink-soft);}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.06em;
+  background:var(--c-sand);color:var(--c-brown);padding:.22rem .62rem;border-radius:999px;
+}
+.card-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.75rem;border-top:1px dashed var(--c-line);}
+
+/* stat/like/fav */
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.3rem;background:#fff;border:1px solid var(--c-line);
+  border-radius:999px;padding:.3rem .72rem;font-size:.83rem;color:var(--c-ink-soft);
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.mini-btn:hover{background:var(--c-sand);color:var(--c-brown-deep);transform:translateY(-1px);}
+.mini-btn[aria-pressed="true"]{background:var(--c-brown);border-color:var(--c-brown);color:#fff;}
+.mini-btn.icon-only{padding:.34rem .55rem;}
+
+/* ---------- filter bar ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;align-items:center;}
+.filter-bar .chip{
+  background:#fff;border:1px solid var(--c-line);border-radius:999px;padding:.45rem 1rem;font-size:.88rem;
+  color:var(--c-ink-soft);transition:all .2s;font-weight:600;
+}
+.filter-bar .chip:hover{border-color:var(--c-brown-mid);color:var(--c-brown-deep);}
+.filter-bar .chip[aria-pressed="true"]{background:var(--c-brown);border-color:var(--c-brown);color:#fff;}
+.search-box{position:relative;margin-left:auto;min-width:min(100%,15rem);}
+.search-box input{
+  width:100%;padding:.55rem 2.4rem .55rem 1rem;border-radius:999px;border:1px solid var(--c-line);
+  font-size:.9rem;color:var(--c-ink);background:#fff;
+}
+.search-box input:focus{border-color:var(--c-brown-mid);}
+.search-box::after{content:"⌕";position:absolute;right:.9rem;top:50%;transform:translateY(-50%);color:var(--c-brown-mid);font-size:1.05rem;pointer-events:none;}
+@media (max-width:640px){.search-box{margin-left:0;width:100%;}}
+.empty-note{
+  display:none;text-align:center;padding:2.2rem 1rem;border:1px dashed var(--c-line);
+  border-radius:var(--radius);color:var(--c-ink-soft);background:#fff;font-size:.95rem;
+}
+.empty-note.show{display:block;}
+
+/* ---------- steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:s;}
+.step{
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);padding:1.35rem 1.2rem;
+  position:relative;transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow-m);}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.6rem;font-weight:800;color:var(--c-tan);line-height:1;
+  display:block;margin-bottom:.6rem;letter-spacing:-.02em;
+}
+.step h3{margin:0 0 .45rem;font-size:1.03rem;color:var(--c-brown-deep);}
+.step p{margin:0;font-size:.9rem;color:var(--c-ink-soft);}
+@media (max-width:960px){.steps{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:560px){.steps{grid-template-columns:1fr;}}
+
+/* ---------- split feature ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.split img{border-radius:18px;box-shadow:var(--shadow-m);}
+@media (max-width:860px){.split{grid-template-columns:1fr;}}
+.tick-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem;}
+.tick-list li{display:flex;gap:.65rem;font-size:.95rem;color:var(--c-ink-soft);}
+.tick-list li::before{content:"✓";color:var(--c-accent);font-weight:800;flex:0 0 auto;}
+
+/* ---------- table ---------- */
+.table-scroll{overflow-x:auto;border:1px solid var(--c-line);border-radius:var(--radius);background:#fff;}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem;}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--c-line);}
+thead th{background:var(--c-sand);color:var(--c-brown-deep);font-weight:700;white-space:nowrap;}
+tbody tr:last-child td{border-bottom:none;}
+tbody tr:hover{background:#fdf8f2;}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.75rem;}
+.faq-item{background:#fff;border:1px solid var(--c-line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;background:none;border:none;text-align:left;padding:1rem 1.1rem;font-size:1rem;font-weight:700;
+  color:var(--c-brown-deep);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--c-brown-mid);transition:transform .25s;flex:0 0 auto;}
+.faq-q[aria-expanded="true"]::after{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{margin:0;padding:0 1.1rem 1.1rem;font-size:.93rem;color:var(--c-ink-soft);}
+
+/* ---------- news / list ---------- */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  display:grid;grid-template-columns:auto 1fr auto;gap:1.1rem;align-items:center;
+  background:#fff;border:1px solid var(--c-line);border-radius:12px;padding:1rem 1.2rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.news-item:hover{transform:translateX(4px);border-color:var(--c-tan);box-shadow:var(--shadow-s);}
+.news-date{
+  font-weight:800;color:var(--c-brown);font-size:.9rem;white-space:nowrap;
+  background:var(--c-sand);border-radius:9px;padding:.45rem .7rem;
+}
+.news-item h3{margin:0 0 .25rem;font-size:1rem;color:var(--c-brown-deep);}
+.news-item p{margin:0;font-size:.88rem;color:var(--c-ink-soft);}
+@media (max-width:640px){.news-item{grid-template-columns:1fr;gap:.5rem;}}
+
+/* ---------- comment / share ---------- */
+.share-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem;}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);opacity:0;pointer-events:none;
+  background:var(--c-brown-deep);color:#fff;padding:.75rem 1.3rem;border-radius:999px;font-size:.9rem;
+  z-index:200;transition:opacity .25s,transform .25s;box-shadow:var(--shadow-m);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+.comment-box{background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);padding:1.3rem;}
+.comment-box h3{margin:0 0 .8rem;font-size:1.05rem;color:var(--c-brown-deep);}
+.comment-box textarea{
+  width:100%;min-height:5rem;border:1px solid var(--c-line);border-radius:10px;padding:.75rem;
+  font-family:inherit;font-size:.93rem;resize:vertical;color:var(--c-ink);
+}
+.comment-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem;}
+.comment-list li{background:var(--c-cream);border-left:3px solid var(--c-tan);border-radius:0 10px 10px 0;padding:.7rem .95rem;font-size:.9rem;color:var(--c-ink-soft);}
+.comment-list li strong{color:var(--c-brown-deep);}
+
+/* ---------- footer ---------- */
+.site-footer{background:var(--c-brown-deep);color:#dcc9b8;padding:3rem 0 1.6rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.footer-grid h4{color:#fdf6ee;font-size:1rem;margin:0 0 .9rem;}
+.footer-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;}
+.footer-grid a{color:#dcc9b8;}
+.footer-grid a:hover{color:var(--c-tan);}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2.2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.83rem;color:#b9a390;}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr;}}
+
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--c-line);background:#fff;color:var(--c-brown-deep);font-size:1.1rem;
+  display:grid;place-items:center;box-shadow:var(--shadow-m);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{transform:translateY(-3px);background:var(--c-sand);}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:none;}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  .reveal{opacity:1;transform:none;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header" id="top">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="色棕三区 首页">
+      <span class="logo-mark" aria-hidden="true">色棕</span>
+      色棕三区
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">关于色棕三区</a></li>
+        <li><a href="#solution">分色方案</a></li>
+        <li><a href="#process">工艺参数</a></li>
+        <li><a href="#cases">应用实例</a></li>
+        <li><a href="#quality">品质标准</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="eyebrow">棕色调 · 分色管理 · 稳定落地</p>
+        <h1 id="heroTitle">色棕三区：让每一批棕色调<em>保持一致的呼吸感</em></h1>
+        <p class="lead">
+          色棕三区是一套面向品牌与制造端的棕色调分色管理方法。我们把棕色调拆解为明度、红黄倾向与饱和度三个可控区间，
+          用统一的参数语言描述同一块棕色，让面料、皮革、涂料、包装与印刷品在跨批次、跨工厂时依然呈现稳定统一的视觉气质。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#solution">查看分色方案</a>
+          <a class="btn btn-ghost" href="#process">了解工艺参数</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="色棕三区关键数据">
+        <div><strong>3区</strong><span>明度分区的清晰边界</span></div>
+        <div><strong>ΔE≤1.2</strong><span>批次间色差控制目标</span></div>
+        <div><strong>48项</strong><span>常规检测与留样节点</span></div>
+        <div><strong>12类</strong><span>覆盖的基材与工艺路径</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="section" id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">About</p>
+        <h2 id="introTitle">什么是色棕三区？棕色调为什么需要分区管理</h2>
+        <p>
+          棕色看似简单，实际上是最容易在不同材质、不同光源下产生偏差的颜色之一。色棕三区的核心主张，是把宽泛的“棕色系”
+          按明度与倾向划分为三个可操作区间，配合统一的取样、比对与留样规则，让负责配色、打样、生产与验收的各方使用同一套语言。
+        </p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=900&q=70" alt="色棕三区浅明度区间对应的浅棕色布料样品展示" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">浅区 L1</span>
+            <h3>色棕三区浅明度区间</h3>
+            <p>以浅棕、驼色、奶茶棕为代表，明度高、黄相温和。适合春夏面料、家居软装与包装底色，需要在白度差异明显的基材上做补偿。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=900&q=70" alt="色棕三区中明度区间对应的中棕色皮革纹理特写" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">中区 L2</span>
+            <h3>色棕三区中明度区间</h3>
+            <p>以栗棕、焦糖棕、赭石棕为代表，是色棕三区中使用频率最高的区间。红黄倾向的微调决定了它偏向温暖还是偏向沉稳。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1541123437800-1bb1317badc2?auto=format&fit=crop&w=900&q=70" alt="色棕三区深明度区间对应的深棕色木纹与深色工艺表面" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">深区 L3</span>
+            <h3>色棕三区深明度区间</h3>
+            <p>以咖啡棕、可可棕、黑褐棕为代表，明度低、层次深。工艺上更依赖表面处理与光泽控制，稍有不慎就会出现发灰或发红。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="split reveal" style="margin-top:2.6rem;">
+        <div>
+          <h3 style="font-size:1.3rem;color:var(--c-brown-deep);margin-top:0;">色棕三区的三个基本共识</h3>
+          <p style="color:var(--c-ink-soft);">
+            色棕三区并不追求把棕色做得多复杂，而是强调“可复现”。我们总结了三项在实际项目中反复验证的共识，
+            它们构成了色棕三区全部技术文档的底层逻辑。
+          </p>
+          <ul class="tick-list">
+            <li><span><strong>先定明度，再定倾向。</strong>明度决定棕色的骨架，红黄倾向只是微调，顺序错了就会出现“越调越脏”。</span></li>
+            <li><span><strong>光源优先于色卡。</strong>色棕三区要求所有比对在统一光源条件下完成，避免色卡在自然光与灯光下给出矛盾结论。</span></li>
+            <li><span><strong>留样是最终仲裁。</strong>数据会波动，实物留样是色棕三区判定批次是否合格的最后依据。</span></li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1000&q=70" alt="色棕三区实验室中用于棕色调比对的标准光源与色卡工作台" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Solution cards with filter + search -->
+  <section class="section alt-bg" id="solution" aria-labelledby="solutionTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">Solutions</p>
+        <h2 id="solutionTitle">色棕三区分色方案：按基材与用途选择路径</h2>
+        <p>
+          不同基材对棕色的承载方式完全不同。色棕三区把常见应用归纳为纺织印染、皮革涂饰、涂料木器、印刷包装与陶瓷釉面五大路径，
+          每条路径都有独立的取样方法与容差要求。你可以用下方筛选器快速定位适配方案。
+        </p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按基材筛选分色方案">
+        <button class="chip" data-filter="all" aria-pressed="true">全部方案</button>
+        <button class="chip" data-filter="textile" aria-pressed="false">纺织印染</button>
+        <button class="chip" data-filter="leather" aria-pressed="false">皮革涂饰</button>
+        <button class="chip" data-filter="coating" aria-pressed="false">涂料木器</button>
+        <button class="chip" data-filter="print" aria-pressed="false">印刷包装</button>
+        <div class="search-box">
+          <input type="search" id="planSearch" placeholder="搜索方案名称或关键词" aria-label="搜索分色方案">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="planGrid">
+        <article class="card reveal" data-cat="textile">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=900&q=70" alt="色棕三区纺织印染方案中的棕色棉质面料染色效果" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">纺织印染</span>
+            <h3>棉针织布棕色调连续染色方案</h3>
+            <p>针对高白度棉坯布，色棕三区建议以分步升温方式控制浅区与中区过渡，减少因吸色速度差异造成的条纹与色花。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" aria-pressed="false" data-count="36">♡ <span>36</span></button>
+              <button class="mini-btn fav-btn icon-only" aria-pressed="false" aria-label="收藏该方案" title="收藏">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="leather">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1547949003-9792a18a2601?auto=format&fit=crop&w=900&q=70" alt="色棕三区皮革涂饰方案中棕色牛皮涂层的哑光表面" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">皮革涂饰</span>
+            <h3>头层牛皮深区棕色调涂饰方案</h3>
+            <p>深区棕色在皮革上容易被压得发黑。色棕三区通过控制涂层厚度与补伤工序，保持深棕的通透层次而不显死板。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" aria-pressed="false" data-count="28">♡ <span>28</span></button>
+              <button class="mini-btn fav-btn icon-only" aria-pressed="false" aria-label="收藏该方案" title="收藏">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="coating">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=900&q=70" alt="色棕三区涂料木器方案中棕色调木纹漆样板" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">涂料木器</span>
+            <h3>木器棕色调修色与罩面方案</h3>
+            <p>木材本身纹理深浅不一，色棕三区建议先做底得色统一，再以半透明色浆分层叠加，避免一次性上色导致局部过深。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" aria-pressed="false" data-count="41">♡ <span>41</span></button>
+              <button class="mini-btn fav-btn icon-only" aria-pressed="false" aria-label="收藏该方案" title="收藏">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="print">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=900&q=70" alt="色棕三区印刷包装方案中棕色专色油墨印出的纸盒样品" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">印刷包装</span>
+            <h3>包装盒棕色调专色还原方案</h3>
+            <p>专色棕在不同纸张上的表现差异极大。色棕三区提供以四色替代与专色混合两套路径，并给出纸张开料方向对色相的影响提示。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" aria-pressed="false" data-count="33">♡ <span>33</span></button>
+              <button class="mini-btn fav-btn icon-only" aria-pressed="false" aria-label="收藏该方案" title="收藏">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="textile">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=900&q=70" alt="色棕三区纺织方案中棕色成衣面料的整体呈现效果" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">纺织印染</span>
+            <h3>成衣洗水棕色调批次一致性方案</h3>
+            <p>水洗后色光漂移是棕色调服装的常见问题。色棕三区在面料阶段预留漂移量，让成衣出水后的棕色调落在目标区间内。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" aria-pressed="false" data-count="22">♡ <span>22</span></button>
+              <button class="mini-btn fav-btn icon-only" aria-pressed="false" aria-label="收藏该方案" title="收藏">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="coating">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?auto=format&fit=crop&w=900&q=70" alt="色棕三区陶瓷釉面棕色调烧成样块细节" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">陶瓷釉面</span>
+            <h3>釉面棕色调烧成区间控制方案</h3>
+            <p>釉色受烧成曲线影响显著。色棕三区以窑位分区取样为方法，配合深浅区间的容差设定，减少同窑不同位的色差争议。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" aria-pressed="false" data-count="19">♡ <span>19</span></button>
+              <button class="mini-btn fav-btn icon-only" aria-pressed="false" aria-label="收藏该方案" title="收藏">☆</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配到相关方案，请更换关键词或选择“全部方案”。</p>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section" id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">Process</p>
+        <h2 id="processTitle">色棕三区工艺参数与四步落地流程</h2>
+        <p>
+          从接收参考样到最终验收，色棕三区把全过程拆为四个节点。每个节点都规定了输入、输出与判定方式，
+          让不同岗位的人在同一条线上协作，减少反复返工带来的成本消耗。
+        </p>
+      </div>
+
+      <div class="steps reveal">
+        <div class="step">
+          <h3>参考样确认</h3>
+          <p>明确目标棕色的明度区间与红黄倾向，确认参考样的光源条件与批次，形成可追溯的编号与影像记录。</p>
+        </div>
+        <div class="step">
+          <h3>小样打色</h3>
+          <p>在同一基材上完成初轮打色，记录配方、时间、温度等关键参数，判断是否落入对应区间的容差范围。</p>
+        </div>
+        <div class="step">
+          <h3>中试验证</h3>
+          <p>扩大至生产规模验证稳定性，重点观察不同机台、不同批次基材造成的漂移，并据此微调配方。</p>
+        </div>
+        <div class="step">
+          <h3>量产留样</h3>
+          <p>每批留取实物样品并编号归档，配合色差数据形成对照表，作为后续争议处理的统一依据。</p>
+        </div>
+      </div>
+
+      <div class="table-scroll reveal" style="margin-top:2.2rem;">
+        <table>
+          <caption style="caption-side:top;text-align:left;padding:1rem 1rem 0;color:var(--c-ink-soft);font-size:.9rem;">
+            色棕三区不同明度区间的常用参数参考（数值为经验范围，需结合实际基材调整）
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">区间</th>
+              <th scope="col">明度目标</th>
+              <th scope="col">红黄倾向</th>
+              <th scope="col">建议容差</th>
+              <th scope="col">常见风险</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>浅区 L1</td>
+              <td>偏高，接近浅驼与奶棕</td>
+              <td>黄相略强、红相需克制</td>
+              <td>ΔE≤1.5</td>
+              <td>基材白度不匀导致的浅色斑</td>
+            </tr>
+            <tr>
+              <td>中区 L2</td>
+              <td>中等，栗棕与焦糖棕之间</td>
+              <td>红黄可调，注意冷暖平衡</td>
+              <td>ΔE≤1.2</td>
+              <td>红相过量造成偏砖红</td>
+            </tr>
+            <tr>
+              <td>深区 L3</td>
+              <td>偏低，咖啡与可可棕之间</td>
+              <td>以黑相支撑，红必须压住</td>
+              <td>ΔE≤1.0</td>
+              <td>表面光泽差异放大色差观感</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="split reveal" style="margin-top:2.8rem;direction:rtl;">
+        <div style="direction:ltr;">
+          <h3 style="font-size:1.3rem;color:var(--c-brown-deep);margin-top:0;">把色棕三区参数翻译成日常语言</h3>
+          <p style="color:var(--c-ink-soft);">
+            数字化指标不是用来制造门槛的。色棕三区在项目推进中会同步输出一份面向现场的语言版本，
+            让技术人员与业务人员对同一块棕色有一致的描述方式，减少“再深一点”这类模糊沟通。
+          </p>
+          <ul class="tick-list">
+            <li><span>浅区偏黄时，优先考虑基材白度与罩面透明度，而不是急着加红。</span></li>
+            <li><span>中区显脏，多半是明度被压低，可用降低染料浓度并调整时间的方式拉回。</span></li>
+            <li><span>深区发红，检查是否叠加过多暖色调，先减量再补黑相。</span></li>
+            <li><span>同一批面料的光泽差异，需要在观感比对时固定角度，否则色差会被误判。</span></li>
+          </ul>
+        </div>
+        <div style="direction:ltr;">
+          <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1000&q=70" alt="色棕三区工艺现场记录棕色染色参数的技术人员工作场景" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cases -->
+  <section class="section dark-bg" id="cases" aria-labelledby="casesTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">Cases</p>
+        <h2 id="casesTitle">色棕三区在真实项目中的落地记录</h2>
+        <p>
+          色棕三区的方法并非抽象概念。以下记录来自家居、服饰、包装与建材方向的合作项目，
+          每一项都围绕棕色调的稳定呈现展开，并给出了可以复用的处理思路。
+        </p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card reveal" style="background:#fff;">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=900&q=70" alt="色棕三区合作家居项目中棕色系沙发与木质家具的整体搭配" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">家居软装</span>
+            <h3>整屋棕色系选材的色棕三区协调</h3>
+            <p>项目需要沙发、木器、地毯与窗帘在同一个空间里形成层次但不冲撞。色棕三区将其分别归入浅区、中区与深区，
+            以明度梯度建立秩序，最终使空间呈现柔和而不单调的棕色氛围。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" aria-pressed="false" data-count="47">♡ <span>47</span></button>
+              <button class="mini-btn fav-btn icon-only" aria-pressed="false" aria-label="收藏该案例" title="收藏">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" style="background:#fff;">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=900&q=70" alt="色棕三区服饰项目中棕色外套与配饰的系列陈列" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">服饰系列</span>
+            <h3>一季棕色系系列的多批次一致性</h3>
+            <p>同一季的棕色外套跨越三个工厂生产，面料批次超过二十个。色棕三区通过统一留样标准与光源条件，
+            把批次间的观感差异控制在可接受范围内，减少门店端的退换与投诉。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" aria-pressed="false" data-count="38">♡ <span>38</span></button>
+              <button class="mini-btn fav-btn icon-only" aria-pressed="false" aria-label="收藏该案例" title="收藏">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" style="background:#fff;">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1607083206968-13611e3d76db?auto=format&fit=crop&w=900&q=70" alt="色棕三区包装项目中棕色纸盒与烫金工艺的组合呈现" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">包装印刷</span>
+            <h3>牛皮纸包装的棕色调层次控制</h3>
+            <p>牛皮纸本色偏黄，直接加印专色往往显得浑浊。色棕三区建议保留纸基本色，仅在局部以深区棕色做层次区分，
+            让包装在控制成本的同时保留质感。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" aria-pressed="false" data-count="26">♡ <span>26</span></button>
+              <button class="mini-btn fav-btn icon-only" aria-pressed="false" aria-label="收藏该案例" title="收藏">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" style="background:#fff;">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=900&q=70" alt="色棕三区建材项目中棕色木地板与墙面的搭配效果" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">建材饰面</span>
+            <h3>木地板棕色调的批次衔接方案</h3>
+            <p>大面积铺设对色差极为敏感。色棕三区将同批号优先铺设、跨批号分区过渡的规则写入施工要求，
+            使批次差异在视觉上被转化为自然的明度节奏。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" aria-pressed="false" data-count="31">♡ <span>31</span></button>
+              <button class="mini-btn fav-btn icon-only" aria-pressed="false" aria-label="收藏该案例" title="收藏">☆</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quality -->
+  <section class="section" id="quality" aria-labelledby="qualityTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">Quality</p>
+        <h2 id="qualityTitle">色棕三区品质标准：从抽检到争议处理</h2>
+        <p>
+          标准的意义在于让不同的人做出接近的判断。色棕三区的品质体系包含三个部分：日常抽检规则、
+          数据与实物结合的判定方式，以及出现争议时的处理流程。三者共同支撑棕色调的长期稳定。
+        </p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <div class="card-body">
+            <span class="tag">抽检规则</span>
+            <h3>按区间设置抽检密度</h3>
+            <p>深区与中区对视觉敏感度更高，色棕三区建议提高首件与换卷时的抽检频率，浅区则以批次头中尾三点取样为主，
+            在保证准确性的同时控制检测成本。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-body">
+            <span class="tag">判定方式</span>
+            <h3>数据与实物双重结论</h3>
+            <p>色差仪数据给出客观区间，实物留样提供最终判断。当两者结论不一致时，色棕三区以留样对比为准，
+            并回溯光源条件与测量位置，避免单一数据带来误判。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-body">
+            <span class="tag">争议处理</span>
+            <h3>可追溯的留样编号</h3>
+            <p>每一批留存样品都有独立编号，记录生产时间、机台与配方版本。争议出现时可以快速定位到具体批次，
+            用同一编号下的实物与数据同步比对，减少沟通成本。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="split reveal" style="margin-top:2.6rem;">
+        <div>
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1000&q=70" alt="色棕三区品控人员使用色差仪测量棕色样品的数据记录场景" loading="lazy">
+        </div>
+        <div>
+          <h3 style="font-size:1.3rem;color:var(--c-brown-deep);margin-top:0;">让色棕三区成为团队的共同语言</h3>
+          <p style="color:var(--c-ink-soft);">
+            很多色差争议并非来自产品本身，而是来自描述方式的不统一。色棕三区要求项目启动时先完成一次简短的内部对齐：
+            明确目标落在哪个明度区间、允许的倾向偏移是多少、由谁负责留样归档。
+            一次半小时的对齐，往往能省下后续数周的返工。
+          </p>
+          <ul class="tick-list">
+            <li><span>统一使用区间名称描述棕色，避免“深一点”“暖一点”这类相对表述。</span></li>
+            <li><span>把参考样的影像记录随文档一并归档，供跨地域团队随时查阅。</span></li>
+            <li><span>每季度复核一次留样库，清理受光照影响的失效样品。</span></li>
+          </ul>
+          <div class="share-row">
+            <button class="btn btn-primary" id="copyLinkBtn" type="button" style="background:var(--c-brown);color:#fff;">复制本页链接</button>
+            <button class="btn btn-ghost" id="shareBtn" type="button" style="border-color:var(--c-brown-mid);color:var(--c-brown-deep);">分享给同事</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="section alt-bg" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">Updates</p>
+        <h2 id="newsTitle">色棕三区动态与观察</h2>
+        <p>围绕棕色调分色管理的实践记录、行业观察与方法更新，帮助团队持续校准自己的棕色标准。</p>
+      </div>
+
+      <div class="news-list reveal">
+        <article class="news-item">
+          <span class="news-date">2026-11-26</span>
+          <div>
+            <h3>色棕三区发布深区棕色调光泽控制补充指引</h3>
+            <p>针对深棕色在哑光与半哑光表面的色差观感差异，补充了固定观察角度与留样表面的处理建议。</p>
+          </div>
+          <button class="mini-btn like-btn" aria-pressed="false" data-count="15">♡ <span>15</span></button>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-10-18</span>
+          <div>
+            <h3>秋冬面料项目中色棕三区浅区应用比例上升</h3>
+            <p>多个服饰系列将浅棕与奶棕作为主色，色棕三区浅区方案的取样频次随之增加，基材白度管理成为关注重点。</p>
+          </div>
+          <button class="mini-btn like-btn" aria-pressed="false" data-count="21">♡ <span>21</span></button>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-09-07</span>
+          <div>
+            <h3>色棕三区在线比对流程完成一轮小范围试点</h3>
+            <p>异地团队通过统一光源与影像记录共享比对结果，减少往返寄样次数，试点项目反馈整体沟通效率有所提升。</p>
+          </div>
+          <button class="mini-btn like-btn" aria-pressed="false" data-count="18">♡ <span>18</span></button>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-08-21</span>
+          <div>
+            <h3>关于中区棕色调红相过量的案例复盘</h3>
+            <p>复盘某批次偏砖红的原因，确认问题出在暖色浆叠加顺序，色棕三区据此更新了中区配色的操作提示。</p>
+          </div>
+          <button class="mini-btn like-btn" aria-pressed="false" data-count="24">♡ <span>24</span></button>
+        </article>
+      </div>
+
+      <div class="comment-box reveal" style="margin-top:2.2rem;">
+        <h3>留下你的棕色调经验</h3>
+        <p style="margin:0 0 .8rem;color:var(--c-ink-soft);font-size:.93rem;">你在项目中遇到过哪些色棕三区相关问题？欢迎简短记录，方便后来者参考。</p>
+        <textarea id="commentInput" placeholder="例如：深区棕色在哑光面上总是显得发灰……" aria-label="输入你的经验分享"></textarea>
+        <div style="margin-top:.8rem;display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;">
+          <button class="btn btn-primary" id="commentSubmit" type="button">发布分享</button>
+          <span id="commentHint" style="font-size:.85rem;color:var(--c-ink-soft);"></span>
+        </div>
+        <ul class="comment-list" id="commentList">
+          <li><strong>林工</strong>：浅区棕色在漂白棉布上容易偏黄，后来按色棕三区建议先做基材白度统一，效果明显好了。</li>
+          <li><strong>周女士</strong>：深棕皮革的哑光与亮面对比后观感差别很大，固定观察角度之后争议少了很多。</li>
+          <li><strong>陈先生</strong>：牛皮纸包装直接用专色确实容易浑，保留纸基本色这个思路很实用。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">FAQ</p>
+        <h2 id="faqTitle">色棕三区常见问题解答</h2>
+        <p>整理自实际项目中的高频疑问，覆盖区间划分、光源条件、容差设定与留样管理等方向。</p>
+      </div>
+
+      <div class="faq reveal" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">色棕三区的三个区间是如何确定的？</button>
+          <div class="faq-a"><p>色棕三区以明度为主要划分依据，同时兼顾红黄倾向的相对比例。浅区偏明亮、中区为日常主力、深区偏沉稳，三个区间的边界来自大量实物比对的统计结果，保证相邻区间既能区分又不会产生断层。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么强调光源条件要比对色卡更重要？</button>
+          <div class="faq-a"><p>同一块棕色在不同色温下会呈现明显不同的冷暖倾向。色棕三区要求所有比对在统一光源下进行，因为色卡只是参考，而实际使用场景中的观感才是最终依据。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">容差数值是否可以按照项目实际情况调整？</button>
+          <div class="faq-a"><p>可以。表格中的容差是色棕三区的经验参考值，若项目对成本或工艺窗口有特殊要求，可在保证区间归属明确的前提下适当调整，但需要同步告知所有参与方。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">留样保存多久比较合适？</button>
+          <div class="faq-a"><p>色棕三区建议常规产品至少保存一个完整销售周期，并对留样库做定期检查。受光照或温湿度影响的样品需要及时更换，否则会误导后续比对。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">跨工厂生产时最容易出现什么问题？</button>
+          <div class="faq-a"><p>最常见的是基材差异与设备条件差异叠加导致的漂移。色棕三区建议在开工前完成一次跨厂对照打样，以同一参考样为基准分别给出参数，而不是直接沿用同一套配方。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>色棕三区</h4>
+        <p style="margin:0;color:#cbb7a4;">以明度、倾向与留样为支点的棕色调分色管理方法，服务纺织、皮革、涂料、印刷与建材等应用方向。</p>
+      </div>
+      <div>
+        <h4>方案</h4>
+        <ul>
+          <li><a href="#solution">色棕三区分色方案</a></li>
+          <li><a href="#process">工艺参数与流程</a></li>
+          <li><a href="#cases">应用实例</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#quality">品质标准</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>邮箱：hello@sezongsanqu.example</li>
+          <li>工作时段：周一至周五 9:00-18:00</li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 色棕三区 · 棕色调分色管理与配色研究</span>
+      <span>关键词主题：色棕三区 · 色棕三区配色 · 色棕三区色差控制</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"色棕三区",
+  "url":"https://www.sezongsanqu.example/",
+  "description":"色棕三区专注棕色调分色管理与配色落地，提供浅区、中区、深区三个明度区间的工艺参数、色差控制与留样管理方法。",
+  "email":"hello@sezongsanqu.example",
+  "knowsAbout":["色棕三区","棕色调分色","色棕三区配色方案","色棕三区色差控制"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"customer service",
+    "email":"hello@sezongsanqu.example",
+    "availableLanguage":["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"色棕三区的三个区间是如何确定的？","acceptedAnswer":{"@type":"Answer","text":"色棕三区以明度为主要划分依据，同时兼顾红黄倾向的相对比例，三个区间来自大量实物比对的统计结果。"}},
+    {"@type":"Question","name":"为什么强调光源条件要比对色卡更重要？","acceptedAnswer":{"@type":"Answer","text":"同一块棕色在不同色温下会呈现不同冷暖倾向，色棕三区要求所有比对在统一光源下进行。"}},
+    {"@type":"Question","name":"容差数值是否可以按照项目实际情况调整？","acceptedAnswer":{"@type":"Answer","text":"可以，在保证区间归属明确的前提下可结合工艺窗口适当调整，并同步告知所有参与方。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* mobile nav */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('siteNav');
+  toggle.addEventListener('click',function(){
+    var open=toggle.getAttribute('aria-expanded')==='true';
+    toggle.setAttribute('aria-expanded',String(!open));
+    nav.setAttribute('data-open',String(!open));
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=900){
+      toggle.setAttribute('aria-expanded','false');
+      nav.setAttribute('data-open','false');
+    }
+  });
+
+  /* toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* likes */
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.like-btn');
+    if(!btn)return;
+    var pressed=btn.getAttribute('aria-pressed')==='true';
+    var base=parseInt(btn.getAttribute('data-count'),10)||0;
+    var span=btn.querySelector('span');
+    if(pressed){
+      btn.setAttribute('aria-pressed','false');
+      btn.firstChild.nodeValue='♡ ';
+      span.textContent=base;
+    }else{
+      btn.setAttribute('aria-pressed','true');
+      btn.firstChild.nodeValue='♥ ';
+      span.textContent=base+1;
+    }
+  });
+
+  /* favorites */
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.fav-btn');
+    if(!btn)return;
+    var pressed=btn.getAttribute('aria-pressed')==='true';
+    btn.setAttribute('aria-pressed',String(!pressed));
+    btn.textContent=pressed?'☆':'★';
+    showToast(pressed?'已取消收藏':'已加入收藏');
+  });
+
+  /* filter + search */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.filter-bar .chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#planGrid .card'));
+  var searchInput=document.getElementById('planSearch');
+  var emptyNote=document.getElementById('emptyNote');
+  var activeCat='all';
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=card.textContent.toLowerCase();
+      var matchCat=(activeCat==='all'||cat===activeCat);
+      var matchKw=(!kw||text.indexOf(kw)>-1);
+      var ok=matchCat&&matchKw;
+      card.style.display=ok?'':'none';
+      if(ok)visible++;
+    });
+    emptyNote.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeCat=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var expanded=q.getAttribute('aria-expanded')==='true';
+      var panel=q.nextElementSibling;
+      q.setAttribute('aria-expanded',String(!expanded));
+      if(!expanded){
+        panel.style.maxHeight=panel.scrollHeight+'px';
+      }else{
+        panel.style.maxHeight='0';
+      }
+    });
+  });
+
+  /* copy link */
+  document.getElementById('copyLinkBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      },function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:'色棕三区',text:'色棕三区棕色调分色管理与配色方案',url:window.location.href})
+        .catch(function(){});
+    }else{
+      showToast('可复制本页链接后分享给同事，或直接使用系统分享方式');
+    }
+  });
+
+  /* comment */
+  var commentInput=document.getElementById('commentInput');
+  var commentList=document.getElementById('commentList');
+  var commentHint=document.getElementById('commentHint');
+  document.getElementById('commentSubmit').addEventListener('click',function(){
+    var val=(commentInput.value||'').trim();
+    if(val.length<4){
+      commentHint.textContent='请至少填写 4 个字，方便他人理解你的经验。';
+      commentHint.style.color='#b0562c';
+      return;
+    }
+    var li=document.createElement('li');
+    var strong=document.createElement('strong');
+    strong.textContent='访客';
+    li.appendChild(strong);
+    li.appendChild(document.createTextNode('：'+val));
+    commentList.insertBefore(li,commentList.firstChild);
+    commentInput.value='';
+    commentHint.textContent='已发布，感谢分享你的棕色调经验。';
+    commentHint.style.color='var(--c-green)';
+    showToast('分享已发布');
+  });
+
+  /* back to top */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* reveal on scroll */
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    },{threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});
+  }
+
+  /* active nav highlight */
+  var sections=['intro','solution','process','cases','quality','news','faq'];
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  function setActive(){
+    var pos=window.scrollY+140;
+    var current='';
+    sections.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el&&el.offsetTop<=pos)current=id;
+    });
+    navLinks.forEach(function(a){
+      var href=a.getAttribute('href');
+      a.classList.toggle('active',href==='#'+current);
+    });
+  }
+  window.addEventListener('scroll',setActive,{passive:true});
+  setActive();
+})();
+</script>
+</body>
+        </html>
